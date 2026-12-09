@@ -1,0 +1,6 @@
+*.mat
+*.asv
+*.autosave
+train/
+validation/
+results/
